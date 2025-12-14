@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FeyZ's ShoP — аромат для настроения и времени суток</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poiret+One&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div id="timeToggle" class="time-toggle">Утро</div>
+        <div class="container header-flex">
+            <div class="logo">FeyZ's ShoP</div>
+            <nav>
+                <ul class="header-nav">
+                    <li><a href="#home" class="header-nav__link">Главная</a></li>
+                    <li><a href="#catalog" class="header-nav__link">Каталог</a></li>
+                    <li><a href="#contacts" class="header-nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+ <section id="home" class="home" data-section="suggested-section">
+        <div>
+            <h1 class="home-title">FeyZ's ShoP</h1>
+            <p class="home-content">Подберите аромат под настроение и любое время суток под ваш вкус!</p>
+
+            <!-- Фильтр духов прямо на главной -->
+            <div class="controls">
+                <label>Время суток: 
+                    <select id="timeSelect">
+                        <option value="morning">Утро</option>
+                        <option value="day">День</option>
+                        <option value="evening">Вечер</option>
+                        <option value="night">Ночь</option>
+                    </select>
+                </label>
+                <label>Настроение: 
+                    <select id="moodSelect">
+                        <option value="romantic">Романтичное</option>
+                        <option value="mysterious">Загадочное</option>
+                        <option value="energetic">Энергичное</option>
+                    </select>
+                </label>
+            </div>
+
+            <!-- Карточки выбранных духов -->
+            <div class="product-grid" id="productGrid">
+                <!-- JS будет рендерить сюда подходящие ароматы -->
+            </div>
+        </div>
+    </section>
+
+   
+
+<section id="catalog" class="catalog">
+  <h2>Полный список блюд</h2>
+  <div class="product-grid">
+   <div class="product-card">
+  <img src="./img/рис с курицекй.webp" alt="Aurora">
+  <h2>рис с курицей</h2>
+  <p class="notes">состав:рис,курица,приправы,овощи</p>
+  <p>Утро - на пампе</p>
+  <div class="price">5$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/бекон.webp" alt="Mystery Dawn">
+  <h2>бекон</h2>
+  <p class="notes">свинина,масло,приправы</p>
+  <p>Утро - на пампе</p>
+  <div class="price">6$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/борщ.webp" alt="Energy Boost">
+  <h2>борщ</h2>
+  <p class="notes">сосстав:капуста ,свекла,масло,вода,приправы</p>
+  <p>Утро - на пампе</p>
+  <div class="price">3$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/бургер.webp" alt="Sunshine">
+  <h2>бургер</h2>
+  <p class="notes">состав:тесто ,капуста ,фарш,помидор,сыр</p>
+  <p>День - на пампе</p>
+  <div class="price">5$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/гнездо глухаря.webp" alt="Secret Whisper">
+  <h2>гнездо глухаря</h2>
+  <p class="notes">сосстав:капуста ,огурец,помидор,масло</p>
+  <p>День -на пампе</p>
+  <div class="price">3$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/гороховый суп.webp" alt="Power Hour">
+  <h2>гороховый суп</h2>
+  <p class="notes">состав:горох,приправы,вода,масло,картошка</p>
+  <p>День - на пампе</p>
+  <div class="price">4$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/круасан.webp" alt="Romance Night">
+  <h2>круасан</h2>
+  <p class="notes">состав:тесто ,масло,сгущенное молоко</p>
+  <p>Вечер - на пампе</p>
+  <div class="price">6$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/оливье.webp" alt="Midnight Mystery">
+  <h2>оливье</h2>
+  <p class="notes">состав:картошка,колбоса,огурец,яйцо</p>
+  <p>Вечер - на пампе</p>
+  <div class="price">7$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/пельмени.webp" alt="Night Energy">
+  <h2>пельмени</h2>
+  <p class="notes">состав:тесто,мясо,масло,приправы</p>
+  <p>Вечер - на пампе</p>
+  <div class="price">3$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/пицца.webp" alt="Moonlight">
+  <h2>пицца</h2>
+  <p class="notes">состав:тесто , колбоса ,сыр,масло,приправы</p>
+  <p>Ночь - на пампе</p>
+  <div class="price">6$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/сосиськи.webp" alt="Dark Secret">
+  <h2>сосиски папа может </h2>
+  <p class="notes">состав: засекречен</p>
+  <p>Ночь - на пампе</p>
+  <div class="price">1000$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/спагетти.webp" alt="Night Spark">
+  <h2>паста</h2>
+  <p class="notes">состав:макароны,ветчина,сыр</p>
+  <p>Ночь - на пампе</p>
+  <div class="price">10$</div>
+  <button class="buy-button">Купить</button>
+</div>
+<div class="product-card">
+  <img src="./img/стейк.webp" alt="Morning Bliss">
+  <h2>стейк </h2>
+  <p class="notes">состав:мраморная говядина,масло,приправы</p>
+  <p>Утро - на пампе</p>
+  <div class="price">12$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/суши.webp" alt="Mysterious Aura">
+  <h2>суши</h2>
+  <p class="notes">состав:фила,огурец,сыр ,нори</p>
+  <p>Утро - на пампе</p>
+  <div class="price">10$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/тартилео.webp" alt="Energy Burst">
+  <h2>тарталетка</h2>
+  <p class="notes">состав:крем,масло,черешня</p>
+  <p>Утро - на пампе</p>
+  <div class="price">8$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/тирамисуц.webp" alt="Daylight Romance">
+  <h2>терамису</h2>
+  <p class="notes">состав:крем,тесто,печенье</p>
+  <p>День - на пампе </p>
+  <div class="price">7$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/торт.webp" alt="Day Secret">
+  <h2>торт</h2>
+  <p class="notes">состав:тесто,крем,ягоды</p>
+  <p>День - на пампе</p>
+  <div class="price">15$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="/img/холодец.webp" alt="Day Energy">
+  <h2>холодец</h2>
+  <p class="notes">состав:явинина ,желе</p>
+  <p>День - на пампе</p>
+  <div class="price">700$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/цезврь.webp" alt="Evening Romance">
+  <h2>цезарь</h2>
+  <p class="notes">состав:чере,курица,сухарики,огурец</p>
+  <p>Вечер - на пампе</p>
+  <div class="price">5$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/чискейк.webp" alt="Evening Secret">
+  <h2>Evening Secret</h2>
+  <p class="notes">состав:крем.тесто,ягоды</p>
+  <p>Вечер - на пампе</p>
+  <div class="price">12$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/чичивичный суп.webp" alt="Evening Energy">
+  <h2>чичевичный суп</h2>
+  <p class="notes">состав:чичевица,картошка,приправы</p>
+  <p>Вечер - на пампе</p>
+  <div class="price">8$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/яичница.webp" alt="Night Romance">
+  <h2>яичница</h2>
+  <p class="notes">состав:яйцо,масло,приправы</p>
+  <p>Ночь - на пампе</p>
+  <div class="price">6$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/рис с овощами.webp" alt="Night Mystery">
+  <h2>рис с овощами</h2>
+  <p class="notes">состав:рис , овощи,приправы</p>
+  <p>Ночь - на пампе</p>
+  <div class="price">10$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+<div class="product-card">
+  <img src="./img/плов.webp" alt="Night Energy+">
+  <h2>плов</h2>
+  <p class="notes">состав:рис ,мясо,овощи,приправа</p>
+  <p>Ночь - на пампе</p>
+  <div class="price">4$</div>
+  <button class="buy-button">Купить</button>
+</div>
+
+      </div> <!-- закрываем product-grid -->
+</section> <!-- закрываем catalog -->
+
+<section id="contacts" class="contacts">
+    <h2>Контакты</h2>
+    <div class="contacts-grid">
+      <div class="contact-card">
+        <h3>Email</h3>
+        <p>info@feyzshop.kz</p>
+      </div>
+      <div class="contact-card">
+        <h3>Телефон</h3>
+        <p>+7 777 123 45 67</p>
+      </div>
+      <div class="contact-card">
+        <h3>Адрес</h3>
+        <p>г. Алматы, ул. Примерная, 12</p>
+      </div>
+    </div>
+</section>
+
+<footer>
+  &copy; 2025 FeyZ's ShoP. Все права защищены.
+</footer>
+
+<!-- === МОДАЛКА ОПЛАТЫ === -->
+<div id="paymentModal" class="payment-modal">
+  <div class="payment-window">
+    <span class="close-pay">&times;</span>
+    <h2 class="pay-title">Оплата</h2>
+
+    <p class="pay-product" id="payProduct"></p>
+    <p class="pay-price" id="payPrice"></p>
+
+    <form class="pay-form">
+      <label>Email</label>
+      <input type="email" placeholder="example@gmail.com" required>
+
+      <label>Номер карты</label>
+      <input type="text" placeholder="0000 0000 0000 0000" maxlength="19" required>
+
+      <label>Срок (MM/YY)</label>
+      <input type="text" placeholder="12/28" maxlength="5" required>
+
+      <label>CVV</label>
+      <input type="password" placeholder="***" maxlength="3" required>
+
+      <button type="submit" class="pay-btn">Оплатить</button>
+    </form>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+
+
